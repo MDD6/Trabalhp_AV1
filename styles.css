@@ -1,0 +1,204 @@
+/* Reset de margens e paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #84a43c; /* Define a cor de fundo */
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 14px;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+}
+
+.nav-list li {
+    margin-left: 20px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover {
+    color: #f0a500;
+}
+
+.navbar {
+    display: flex;
+    justify-content: right; /* Espaço entre os itens */
+    align-items: center; /* Alinha verticalmente */
+    background-color: #84a43c; /* Define a cor de fundo */
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 20px; /* Espaçamento entre os itens */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    display: inline-flex;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white; /* Ajusta a cor dos links para contraste */
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: black; /* Cor ao passar o mouse */
+}
+
+/* Ajustando o tamanho do logo no navbar */
+.navbar-brand .logo {
+    width: 70%; /* Reduz o tamanho para 3/4 */
+    max-width: 36px; /* Define um tamanho máximo opcional */
+    height: auto; /* Mantém a proporção da imagem */
+    transition: transform 0.3s ease; /* Suaviza o efeito de zoom */
+}
+
+/* Efeito de zoom-in ao passar o mouse */
+.navbar-brand .logo:hover {
+    transform: scale(1.25); /* Aumenta o tamanho em 15% */
+}
+
+/* Seção de destaque */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+
+.hero img {
+    max-width: 60%;
+    height: auto;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.apresentacao {
+    flex: 2;
+    padding: 20px;
+}
+
+.apresentacao h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.apresentacao p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.apresentacao .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.apresentacao .btn:hover {
+    background-color: #f0a500;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* Estilos para modo escuro */
+.dark-mode {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background-color: #1f1f1f;
+}
+
+.dark-mode .nav-link {
+    color: #f4f4f4;
+}
+
+.dark-mode .nav-link:hover {
+    color: #f0a500;
+}
+
+.dark-mode .btn {
+    background-color: #f0a500;
+    color: #121212;
+}
+
+#dark-mode-toggle {
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+#dark-mode-toggle:hover {
+    background: #f0a500;
+    color: #121212;
+    border-color: #f0a500;
+}
+
+.dark-mode #dark-mode-toggle {
+    background: none;
+    border: 1px solid #f4f4f4;
+    color: #f4f4f4;
+}
+
+.dark-mode #dark-mode-toggle:hover {
+    background: #f0a500;
+    color: #121212;
+    border-color: #f0a500;
+}
